@@ -92,7 +92,11 @@ Ambient explores the application of supervised machine learning to building ener
 
 The project brings together data analysis, regression modelling, model evaluation, feature importance, inference and statistical testing within a single machine learning workflow.
 
+Project Links
+- Google Colab Notebook: [https://colab.research.google.com/drive/1x8IGar1DnnVcsVRiF6KhhSu-BtA1Lxvw?usp=sharing](url)
+- Project Explanation Video: [https://drive.google.com/file/d/1WjBKLTvThLybveX7aNYiEeLyDvY3V2nM/view?usp=sharing](url)
+
 ---
 
 Developed by Bhavana B Iyer  
-B.Tech, Artificial Intelligence and Data Science
+B.Tech, Computer Science Engineering (Artificial Intelligence and Data Science)
