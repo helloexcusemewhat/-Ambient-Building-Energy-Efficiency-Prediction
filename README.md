@@ -88,7 +88,7 @@ The project can be executed using Jupyter Notebook or Google Colab.
 Install the required libraries:
 pip install pandas numpy matplotlib seaborn scikit-learn scipy openpyxl joblib
 
-Open "Ambient.ipynb" and execute the cells sequentially. An internet connection is required to retrieve the dataset.
+Open Google Colab file and execute the cells sequentially. An internet connection is required to retrieve the dataset.
 
 ## Conclusion
 Ambient explores the application of supervised machine learning to building energy efficiency prediction. Through the comparison of three regression algorithms, Random Forest Regression was identified as the best-performing model for estimating heating and cooling loads.
