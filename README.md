@@ -9,7 +9,7 @@ Ambient is a supervised machine learning project developed to estimate the heati
 The project explores the relationship between building design parameters and energy requirements by implementing and comparing three regression algorithms. It also includes feature importance analysis, model serialization, user-input-based prediction and statistical data drift detection.
 
 ## Dataset
-The project uses the Energy Efficiency Dataset from the "UCI Machine Learning Repository" (https://archive.ics.uci.edu/dataset/242/energy+efficiency), as provided in the project problem statement.
+The project uses the Energy Efficiency Dataset from the UCI Machine Learning Repository (https://archive.ics.uci.edu/dataset/242/energy+efficiency), as provided in the project problem statement.
 
 The dataset consists of 768 observations, eight input features and two target variables.
 
@@ -95,12 +95,12 @@ Ambient explores the application of supervised machine learning to building ener
 
 The project brings together data analysis, regression modelling, model evaluation, feature importance, inference and statistical testing within a single machine learning workflow.
 
-#### Project Links
-- "Google Colab Notebook" (https://colab.research.google.com/drive/1x8IGar1DnnVcsVRiF6KhhSu-BtA1Lxvw?usp=sharing)
-- "Watch Video" (https://drive.google.com/file/d/1WjBKLTvThLybveX7aNYiEeLyDvY3V2nM/view?usp=sharing)
+## Project Links
+- Google Colab Notebook: https://colab.research.google.com/drive/1x8IGar1DnnVcsVRiF6KhhSu-BtA1Lxvw?usp=sharing
+- Watch Video: https://drive.google.com/file/d/1WjBKLTvThLybveX7aNYiEeLyDvY3V2nM/view?usp=sharing
 
 ---
 
 Developed by Bhavana B Iyer
-B.Tech, Computer Science Engineering (Artificial Intelligence and Data Science)
+B.Tech: Computer Science Engineering (Artificial Intelligence and Data Science)
 SASTRA University
