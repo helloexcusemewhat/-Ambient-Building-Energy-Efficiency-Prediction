@@ -102,5 +102,7 @@ The project brings together data analysis, regression modelling, model evaluatio
 ---
 
 Developed by Bhavana B Iyer
+
 B.Tech: Computer Science Engineering (Artificial Intelligence and Data Science)
+
 SASTRA University
